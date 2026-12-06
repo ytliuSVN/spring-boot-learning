@@ -17,6 +17,19 @@ public class Student {
 }
 ```
 
+產生 Getter、Setter、toString、equals、hashCode 與建構子
+
+```java
+import lombok.Data;
+
+@Data
+public class Student {
+
+    Integer id;
+    String name;
+}
+```
+
 src/main/java/net/javaguides/lombok/StudentController.java
 
 ```java
