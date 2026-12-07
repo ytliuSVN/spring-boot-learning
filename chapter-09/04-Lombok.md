@@ -1,5 +1,10 @@
 # 單元 4 - Lombok
 
+- 用途：透過添加註解去自動生成對應的程式，讓程式碼變得更簡潔
+- 使用條件：
+    - 在 pom.xml 中加上 lombok
+    - 在 IntelliJ 中安裝 lombok 插件
+
 src/main/java/net/javaguides/lombok/Student.java
 
 ```java
